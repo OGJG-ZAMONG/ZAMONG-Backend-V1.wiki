@@ -12,3 +12,4 @@ Welcome to the ZAMONG-Backend-V1 wiki!
 
 ### Documentation
 * [Entity Relationship Diagram](https://github.com/OGJG-ZAMONG/ZAMONG-Backend-V1/wiki/Entity-Relationship-Diagram)
+* [API Specification](https://ogjg-zamong.github.io/ZAMONG-Backend-V1/)
